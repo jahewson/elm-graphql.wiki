@@ -1,5 +1,3 @@
-# How elm-graphql works
-
 You can find this example at [elm-graphql-demo](https://github.com/jahewson/elm-graphql-demo), with full build instructions.
 
 ## GraphQL Schema
