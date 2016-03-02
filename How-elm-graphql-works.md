@@ -58,7 +58,7 @@ query queryFriends($id: String!) {
 ```
 
 #### Why do we need the queries?
-You might wonder why we don't generate an Elm module given only a GraphQL schema. Firstly, it's nicer to write GraphQL queries in GraphQL, as they're already type safe, can be written using [GraphiQL](https://github.com/graphql/graphiql) and can be shared with other non-Elm users. Secondly, we'd end up with infinite types; look at the`Character` interface in the example above, it defines the field `friends: [Character]`, which is recursive and so can't be translated to an Elm record.
+You might wonder why we don't generate an Elm module given only a GraphQL schema. Firstly, it's nicer to write GraphQL queries in GraphQL, as they're already type safe, can be written using [GraphiQL](https://github.com/graphql/graphiql) and can be shared with other non-Elm users. Secondly, we'd end up with infinite types; look at the`Character` interface our schema, it defines the field `friends: [Character]`, which is recursive and so can't be translated to an Elm record.
 
 ## Elm Module
 
