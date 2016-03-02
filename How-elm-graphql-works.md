@@ -4,7 +4,7 @@ You can find this example at [elm-graphql-demo](https://github.com/jahewson/elm-
 
 We start with a [GraphQL schema](http://graphql.org/docs/typesystem/), which **elm-graphql** automatically fetches from the live GraphQL endpoint using an [introspection query](http://graphql.org/docs/introspection/).
 
-```graphql
+```es6
 interface Character {
   id: String!
   name: String
@@ -45,7 +45,7 @@ type Query {
 
 Before we can generate Elm code, we need some actual GraphQL queries. We create a `StarWars.graphql` file containing named queries which we want to execute against our schema. In this example we had just one query, `queryFriends`, which takes an `id` parameter.
 
-```graphql
+```scala
 query queryFriends($id: String!) {
     human(id: $id) {
         name
