@@ -43,7 +43,7 @@ type Query {
 
 ## GraphQL Queries
 
-Before we can generate Elm code, we need some actual GraphQL queries. We create a `StarWars.graphql` file containing named queries which we want to execute against our schema. In this example we had just one query, `queryFriends`, which takes an `id` parameter.
+Before we can generate Elm code, we need some actual GraphQL queries. We create a `StarWars.graphql` file containing named queries which we want to execute against our schema. In this example we have just one query, `queryFriends`, which takes an `id` parameter.
 
 ```scala
 query queryFriends($id: String!) {
