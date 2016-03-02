@@ -127,7 +127,7 @@ episode =
 
 This module relies on some fairly minimal helper code in [GraphQL.elm](https://github.com/jahewson/elm-graphql/blob/master/src/GraphQL.elm).
 
-We can now execute our query by simply writing:
+We can now execute our query via HTTP as a Task by simply writing:
 
 ```elm
 StarWars.queryFriends "1000"
