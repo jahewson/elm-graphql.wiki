@@ -125,7 +125,8 @@ episode =
             _ -> Err "Unknown Episode")
 ```
 
-This module relies on some fairly minimal helper code in [GraphQL.elm](https://github.com/jahewson/elm-graphql/blob/master/src/GraphQL.elm).
+This module relies on some fairly minimal helper code in [GraphQL.elm](https://github.com/jahewson/elm-graphql/blob/master/src/GraphQL.elm). Notice that the shape of the `QueryFriendsResult` type reflects
+the shape of our query.
 
 We can now create an HTTP Task to execute our query and return a type safe result by simply writing:
 
