@@ -95,12 +95,12 @@ type alias QueryFriendsResult =
     }
 
 
-queryFriends : String -> Task Http.Error QueryFriendsResult
-queryFriends id =
+queryFriends : { id: String } -> Task Http.Error QueryFriendsResult
+queryFriends params =
     let query = """query queryFriends($id: String!) { human(id: $id) { name appearsIn friends { name } } }""" in
     let params =
             object
-                [ ("id", Json.Encode.string id)
+                [ ("id", Json.Encode.string params.id)
                 ]
     in
     GraphQL.query url query "queryFriends" (encode 0 params) queryFriendsResult
@@ -131,5 +131,5 @@ the shape of our query.
 We can now create an HTTP Task to execute our query and return a type safe result by simply writing:
 
 ```elm
-StarWars.queryFriends "1000"
+StarWars.queryFriends { id = "1000" }
 ```
